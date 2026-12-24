@@ -13,7 +13,7 @@ AEROVA is a front-end prototype for a Delhi NCR air-quality and climate-awarenes
 - EV map view
 - Responsive single-page layout and animated background particles
 
-## Project structure
+## structure of the projects
 
 ```text
 .
